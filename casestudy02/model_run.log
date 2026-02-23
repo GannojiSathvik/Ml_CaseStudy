@@ -1,0 +1,21 @@
+Training Stacking Meta-Learner (this takes a moment)...
+Calibrating probabilities...
+
+[Ultimate Stacking Ensemble] AUC = 0.99840
+Optimal threshold: 0.500  →  Fraud F1 = 0.89933
+
+Final Classification Report:
+              precision    recall  f1-score   support
+
+       Legit     0.9944    0.9991    0.9968      2320
+       Fraud     0.9710    0.8375    0.8993        80
+
+    accuracy                         0.9938      2400
+   macro avg     0.9827    0.9183    0.9481      2400
+weighted avg     0.9936    0.9938    0.9935      2400
+
+False Positive Rate: 0.0009  (0.09%)
+
+[✓] Models exported directly to models/ directory
+
+★ Ultimate pipeline complete.
